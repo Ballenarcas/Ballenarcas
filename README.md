@@ -62,12 +62,12 @@
 
 ## 🚀 Featured Projects
 
-### 🍽️ SET&PLATE
+### 🍽️ BOOOST
 A food and nutrition application built with React, FastAPI, and Supabase.
 
 **Tech:** React · FastAPI · Supabase
 
-[View repository](https://github.com/Ballenarcas/12.05-set_plate.git)
+[View repository](https://github.com/Ballenarcas/12.05-booost.git)
 
 ### 🗳️ Votify
 A voting application built with a focus on clean architecture and separation between the client and API.
