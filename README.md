@@ -65,10 +65,10 @@
 
 ---
 
-## 📊 Programming Language Distribution
+## 📊 Contribution Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ballenarcas&layout=donut&langs_count=8&hide=HTML,CSS,Dockerfile,MDX,Mako,Astro" alt="Programming language percentages across public repositories" />
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Ballenarcas" alt="GitHub Streak" /></a>
 </p>
 
 <p align="center">
