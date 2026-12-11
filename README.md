@@ -63,19 +63,6 @@
   <img src="https://img.shields.io/badge/OpenCode-000000?style=flat-square&logo=terminal&logoColor=white" alt="OpenCode" />
 </p>
 
----
-
-## 📊 Contribution Stats
-
-<p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Ballenarcas" alt="GitHub Streak" /></a>
-</p>
-
-<p align="center">
-  Percentages are based on code in my public repositories. Markup, styles, templates, and configuration files are excluded.
-</p>
-
----
 
 ## 🚀 Featured Projects
 
